@@ -1,0 +1,6 @@
+{
+  "name": "Snaplight — Rediseño UX/UI y Prototipo E-commerce",
+  "description": "Auditoría, reconstrucción y rediseño UX/UI funcional de la tienda argentina Snaplight (Snaplight Pool®), con catálogo, ficha de producto, carrito persistente en localStorage y comparativa Original vs Rediseño.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
